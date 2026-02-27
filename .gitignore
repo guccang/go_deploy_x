@@ -1,0 +1,32 @@
+# Binaries
+/go-deploy-x
+cmd/go-deploy-x/go-deploy-x
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Distribution directories
+dist/
+build/
+
+# Test binary
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Dependency directories
+vendor/
+node_modules/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db

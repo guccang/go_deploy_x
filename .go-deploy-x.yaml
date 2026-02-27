@@ -1,0 +1,25 @@
+app_version:
+    current: 1.0.1
+    auto_increment: patch
+build:
+    platforms:
+        - linux/amd64
+        - darwin/amd64
+        - windows/amd64
+        - linux/arm64
+    ldflags: -X main.Version={{.Version}}
+    tags: []
+    gcflags: ""
+config_version: "1.0"
+deploy:
+    local: /usr/local/bin
+    remote: []
+package:
+    format: tar.gz
+    include_files:
+        - README.md
+    compress: true
+project:
+    name: myapp
+    main: ./cmd/go-deploy-x
+    output: ./dist
